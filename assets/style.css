@@ -5,15 +5,15 @@
 
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
-  --white: #ffffff;
-  --black: #000000;
-  --blue: #5899e2;
-  --light-blue: #d6eaff;
-  --green: #9de38c;
-  --purple: #ceaeea;
-  --red: #f22c43;
-  --yellow: #fddd0d;
-  --projectFont: Lexend, Arial, sans-serif;
+  --white: #f1ede1;
+  --black: #393e38;
+  --blue: #a2d3e8;
+  --light-blue: #c7e8f5;
+  --green: #c6e0a6;
+  --purple: #d8c6d8;
+  --red: #ce7c9d;
+  --yellow: #eadb9f;
+  --projectFont: Cormorant Garamond, Arial, sans-serif;
 }
 
 /* individual element styles */
@@ -75,7 +75,7 @@ section {
 }
 
 #bannerShadow {
-  background-color: rgba(160, 213, 240, 0.447);
+  background-color: rgba(186, 214, 227, 0.447);
   height: 100%;
 }
 
