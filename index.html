@@ -12,14 +12,14 @@
   <body>
     <header>
       <div id="navBar" class="flex defaultPageMargin">
-        <a class="blueText" href="./index.html">DTH class template</a>
+        <a class="blueText" href="./index.html?page=home">Home</a>
         <p id="totalCount" class="lightText"></p>
         <nav>
           <ul class="flex">
             <!-- to add a page: create pages/my_page.md and add a link with ?page=my_page -->
-            <li><a class="navLink" href="./index.html?page=page_one">page one</a></li>
-            <li><a class="navLink" href="./index.html?page=page_two">page two</a></li>
-            <li><a class="navLink" href="./index.html?page=page_three">page three</a></li>
+            <li><a class="navLink" href="./index.html?page=page_one">Assignment One</a></li>
+            <li><a class="navLink" href="./index.html?page=page_two">Assignment Two</a></li>
+            <li><a class="navLink" href="./index.html?page=page_three">Assignment Three</a></li>
           </ul>
         </nav>
       </div>
@@ -33,27 +33,27 @@
         <p>Loading...</p>
       </section>
       <p id="charCount" class="lightText"></p>
-      <section>
+      <section id="homeCarousel">
         <div id="carouselMain" class="flex">
           <article class="carouselArt outOfFocusArt" data-artID="1">
-            <h3>headline for article 1</h3>
-            <img src="./assets/images/hirsthals.jpg" alt="article 1 banner image" />
-            <p>This is the text for article 1, you can write here whatever you want.</p>
+            <h3>Current technologies</h3>
+            <img src="./assets/images/picture1.jpeg" alt="article 1 banner image" />
+            <p>Assignment One explores the technologies we rely on, what happens when they fail, and the systems behind them.</p>
           </article>
           <article class="carouselArt inFocusArt" data-artID="2">
-            <h3>headline for article 2</h3>
-            <img src="./assets/images/monaco.jpg" alt="article 2 banner image" />
-            <p>This is the text for article 2, you can write here whatever you want.</p>
+            <h3>Open-source software</h3>
+            <img src="./assets/images/picture2.avif" alt="article 2 banner image" />
+            <p>Assignment Two explores the disadvantages and disadvantages of open-source software in comparison with proprietary software.</p>
           </article>
           <article class="carouselArt outOfFocusArt" data-artID="3">
-            <h3>headline for article 3</h3>
-            <img src="./assets/images/mountains.jpg" alt="article 3 banner image" />
-            <p>This is the text for article 3, you can write here whatever you want.</p>
+            <h3>Scams, AI, and security</h3>
+            <img src="./assets/images/picture3.jpg" alt="article 3 banner image" />
+            <p>Assignment Three explores a phone scam involving AI-generated voice impersonation.</p>
           </article>
         </div>
         <div id="carouselBtnContainer" class="flex">
-          <button id="carouselBtnLeft" class="carouselBtn">&#x2B9C;</button>
-          <button id="carouselBtnRight" class="carouselBtn">&#x2B9E;</button>
+          <button id="carouselBtnLeft" class="carouselBtn">⟵</button>
+          <button id="carouselBtnRight" class="carouselBtn">⟶</button>
         </div>
       </section>
     </main>

@@ -1,23 +1,30 @@
-# Page three
+# Scams, AI, and security
 
-## An open-source project for Human Security: Uwazi
+## About the scam
+One example of an AI-powered scam that targets people in Denmark is when scammers use AI-generated voices to impersonate family members or other people the victim knows and trick them into sending them money. This can be combined with caller ID spoofing, which makes the incoming call appear to also come from the phone number of the person being impersonated. In this way, the scam can exploit personal relationships and trust.
 
-**What is Uwazi?** Uwazi is a project developed by HURIDOCS, which is an NGO based in Geneva, Switzerland. HURIDOCS works with activist groups, human rights organisations, and other NGOs to promote human rights. Uwazi, specifically, is an open-source application designed for people or organisations that need to collect, organise, analyse and structure information related to human rights.
+Using publicly available clips containing a person’s voice, for example videos posted on social media, scammers can generate an AI voice that sounds like that person. The scammer can then, for instance, call someone, pretending to be their family member or friend, who is in an emergency and urgently needs financial help. In other cases, the scammer might call someone, pretending to be their manager and ask them to transfer money for an urgent business-related payment.
 
-**How could it be used in Human Security?** Since Human Security is concerned with threats to people’s safety and human rights, Uwazi could be a useful tool for collecting and organising information related to these issues. For instance, someone conducting research on human rights violations against refugees and migrants could use it to create a database of documents, testimonies and other evidence. In this way, Uwazi could be used for both academic research and the work of organisations documenting human rights violations. 
+In both cases, the call can appear to genuinely come from someone the victim knows in real life, both because the displayed phone number is their actual one and because the voice sounds like the person they know. This combination of urgency and personal trust can make people more likely to fall for the scam.
 
-**Evaluating the project**
-1. **License:** MIT Licence.
-2. **Last commit:** At the time of writing, the latest commit was on December 8, 2026. This indicates that the project is actively being maintained. 
-3. **Contributors:** 52 contributors, with mfacar being the developer with most contributions. 
-4. **Issues:** Issues reported are actively addressed but not always resolved immediately. At the time of writing, the project has 4,089 issues closed, 390 open issues, of which 12 are marked as active. An example I examined showed a developer responding to a reported problem within a day and assigning it for further work.
-5. **Funding:** As mentioned, Uwazi is developed by HURIDOCS, which is funded by grants from philanthropic foundations, diplomatic and development agencies, and private companies, as well as payments from human rights partner organisations and individual donations. Its institutional funders include the Oak Foundation, Google, and the European Commission, among many others.
+## Who and what is involved
+In this scam, there are both individual people, organisations and technologies involved as actors. On an individual level, the victim of the scam and the person being impersonated become involuntarily involved. They are usually related to each other in some way in real life, for example as family members, friends, or colleagues. It is precisely this relationship and the trust between them that the scam exploits. The person being impersonated is most likely not even aware that their voice and identity are being used. 
 
-**My verdict:** I would consider relying on Uwazi for a thesis project, particularly if I needed to collect and organise large amounts of information related to human rights. It appears to be maintained, has an established organisation behind it, and its open-source MIT license gives users the freedom to use and modify the software. 
+The scammer is the person who carried out the fraud and uses technologies to impersonate someone the victim knows. These technologies include AI voice-cloning technology, which is used to generate an imitation of a specific person’s voice. Several providers offer tools that can replicate voices using audio recordings, and these tools are becoming increasingly sophisticated. As mentioned, it can also often involve Caller ID spoofing technology that allows scammers to make a phone call appear to come from a specific phone number. This technology does not necessarily involve AI but compounded with voice-cloning makes the scam increasingly convincing.
+
+In terms of organisations, telecommunications companies provide the phone services and networks through which the scammer makes the phone calls. Social media platforms can be involved, as they may provide access to publicly available recordings of people’s voices, which is used for AI to replicate their voice. Moreover, scammers can use information found on social media platforms about people’s personal lives and their relationships to select and target potential victims. Lastly, banks and payment services, such as MobilePay, can become involved, when victims are tricked into sending money to the scammer through a bank transfer or a payment service.
+
+## What AI changes
+Scams involving phone calls in which someone is convinced they owe money or urgently need to transfer money for an emergency are, as such, nothing new. However, AI makes them more believable than previously.
+
+Phone scams in which someone pretends to represent a Danish public institution and tells the victim to transfer money, for instance saying that they owe money in taxes, have become more familiar to the general public. Previously, these scam calls would have been easier to identify by the voice, as the caller would sound robotic or speak English. These warning signs could make the scam calls more obvious. AI, however, changes the possibilities of what can be done. Scammers can now impersonate the voice of someone the victim knows personally, rather than pretending to be a stranger. This makes the scam less recognisable and more convincing, as the victim may believe they are talking someone, they are close to or know in real life.
+
+## How it could be stopped
+Preventing the misuse of AI technology to replicate voices for this type of scam may be very difficult. At an individual level, families can agree on a code word to verify each other’s identities in case of suspicious phone calls. Moreover, people are encouraged to hang up and call the person back using the phone number they have saved in their contacts. However, these solutions do not solve the root problem of the scams happening in the first place.
+
+At an institutional level, perhaps telecommunications companies could improve their systems for detecting calls involving spoofed caller IDs. While this does not prevent people from using AI-generated voices to impersonate someone, it could make it harder for scammers to make their calls appear to come from people’s actual phone numbers. However, scammers could still use the AI-generated voice to come up with an excuse for why they are calling from a different phone number. Moreover, this solution could also result in legitimate calls being mistakenly detected as spoofs. Alternatively, companies providing AI voice-cloning services could introduce stricter requirements, such as requiring users to prove that they have the consent of the person whose voice they want to replicate. This could make it harder to misuse the technology, but scammers would most likely still find ways around these restrictions.
 
 ### References
-- HURIDOCS. n.d. “About.” Accessed December 9, 2026. https://huridocs.org/about/. 
-- HURIDOCS. n.d. “Funding.” Accessed December 9, 2026. https://huridocs.org/about/funding/. 
-- HURIDOCS. n.d. “Uwazi.” Accessed December 9, 2026. https://huridocs.org/technology/uwazi/. 
-- HURIDOCS. n.d. “Uwazi [GitHub repository].” GitHub. Accessed December 8, 2026. https://github.com/huridocs/uwazi. 
-- Uwazi. n.d. “About us.” Accessed December 9, 2026. https://uwazi.io/about. 
+- Lindegaard, Stine. 2026, October 30. “Svindlere kan nemt klone og misbruge din chefs stemme eller ansigt: ‘Det er ikke science fiction længere’.” DR. Accessed December 9, 2026. [Link](https://www.dr.dk/nyheder/penge/svindlere-kan-nemt-klone-og-misbruge-din-chefs-stemme-eller-ansigt-det-er-ikke-science-fiction). 
+- REFOG. 2026, July 9. “AI Voice Cloning Scams: The Fake ‘Family Emergency’ Call.” Last updated September 26, 2026. Accessed December 9, 2026. [Link](https://www.refog.com/blog/ai-voice-cloning-scams/). 
+- Weng, Ditte Vinterberg. 2024, September 4. “Keep laughing at fake robocalls – they will soon sound just like your friends.” Ingeniøren. Accessed December 9, 2026. [Link](https://ing.dk/artikel/keep-laughing-fake-robocalls-they-will-soon-sound-just-your-friends).

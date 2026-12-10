@@ -1,19 +1,19 @@
 /* root setup */
 
 /* here we import the Lexend font from Google fonts. You can browse other fonts at https://fonts.google.com/*/
-@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Nunito:wght@300;400;500;600;700&display=swap");
 
 /* here we set up project specific variables - this way we can keep the style consistent across all pages and elements. You can also create variable names for specific fonts and other elements */
 :root {
-  --white: #f1ede1;
-  --black: #393e38;
+  --white: #faf9f5;
+  --black: #2d2a2c;
   --blue: #a2d3e8;
   --light-blue: #c7e8f5;
   --green: #c6e0a6;
-  --purple: #d8c6d8;
-  --red: #ce7c9d;
+  --purple: #611d38;
+  --red: #a04d6e;
   --yellow: #eadb9f;
-  --projectFont: Cormorant Garamond, Arial, sans-serif;
+  --projectFont: "Nunito", Arial, sans-serif;
 }
 
 /* individual element styles */
@@ -23,12 +23,15 @@ body {
   padding: 0;
   margin: 0;
   font-weight: 300;
+  background-color: var(--white);
+  cursor: url("./images/ladybugstill-tiny.png") 16 16, auto;
 }
 
 /* some of HTML elements come with element specific style, we want to remove it so we can style them ourselves */
 a {
   color: inherit; /* the "inherit" property ensures that the element uses the same style as its parent - an element specific style will overwrite this property*/
   text-decoration: inherit;
+  cursor: inherit;
 }
 
 ul {
@@ -42,36 +45,41 @@ section {
 /* navigation bar */
 #navBar {
   justify-content: space-between;
+  position: relative;
 }
 
 #navBar>a {
   align-self: center;
-  transition: ease-in-out, 0.3s;
+  transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+  color: var(--black);
+  transform: scale(1);
 }
 
 .navLink,
 .footerLinks {
   margin-left: 20px;
-  transition: ease-in-out, 0.3s;
+  transition: transform 0.3s ease-in-out, color 0.3s ease-in-out;
+  transform: scale(1);
+  display: inline-block;
 }
 
-#navBar>a:hover {
-  color: var(--green);
-  cursor: pointer;
-}
+#navBar>a:hover,
 .navLink:hover {
-  color: var(--blue);
   cursor: pointer;
+  transform: scale(1.05);
 }
 
 /* hero banner */
 
 #pageHero {
-  background-image: url("./images/skagen.jpg");
+  background-image: url("./images/header.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   height: 40vh;
+  -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  border-top: 2px solid #5fa1bc;
 }
 
 #bannerShadow {
@@ -84,66 +92,83 @@ h1 {
   padding: 0;
   align-self: center;
   text-align: center;
+  font-size: 45px;
+  -webkit-text-stroke: 0.4px rgb(143, 48, 94);
+}
+
+h1, h2, h3, h4 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+main h1 {
+  font-size: 36px;
+}
+
+main h2 {
+  font-size: 24px;
+  color: var(--red);
+}
+
+main h3 {
+  font-size: 20px;
+  color: var(--red);
+}
+
+main h4 {
+  font-size: 19px;
 }
 
 /* carousel articles */
 
 #carouselMain {
   justify-content: center;
-  aspect-ratio: 6 / 3;
+  align-items: center;
 }
 
 .carouselArt {
   padding: 20px;
-  aspect-ratio: 4 / 3;
   overflow: hidden;
   position: relative;
-  transition: ease-out, 1s;
-}
-
-.carouselArt::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 50px;
-  background: linear-gradient(to bottom, transparent, var(--white));
-  pointer-events: none;
+  transition: all 1s ease-in-out;
+  font-size: 14px;
 }
 
 .carouselArt img {
   width: 100%;
   aspect-ratio: 2 / 1;
   background-color: var(--light-blue);
+  border-radius: 4px;
 }
 
 #carouselBtnContainer {
   width: 100%;
   justify-content: center;
-  margin-top: 20px;
+  margin-top: -60px;
+  position: relative;
+  z-index: 1;
 }
 
 .carouselBtn {
-  background-color: var(--white);
+  background-color: transparent;
   outline: none;
   border: none;
-  color: var(--blue);
-  font-size: 48px;
-  margin: 0 40px;
-  transition: ease-in-out, 0.3s;
+  color: var(--purple);
+  font-size: 54px;
+  margin: 20px;
+  transition: ease-in-out, 0.4s;
 }
 
 .carouselBtn:hover {
   cursor: pointer;
-  color: var(--green);
   transform: scale(1.3);
 }
 
 /* footer */
 
 footer {
-  background-color: var(--light-blue);
+  background-color: var(--white);
   margin: 0;
 }
 
@@ -154,9 +179,8 @@ footer {
   height: 100px;
   margin: 0;
   padding: 0;
+  color: var(--black);
 }
-
-
 
 /* style classes */
 
@@ -191,8 +215,14 @@ main h2 + p {
 
 /* the resets at the top remove link colours and bullets everywhere, so we give them back inside main */
 main a {
-  color: var(--blue);
+  color: var(--black);
   text-decoration: underline;
+  display: inline-block;
+  transition: transform 0.3s ease-in-out;
+}
+
+main a:hover {
+  transform: scale(1.03);
 }
 
 main ul {
@@ -208,7 +238,7 @@ main img {
 }
 
 .outOfFocusArt {
-  width: 15%;
+  width: 30%;
   font-weight: 100;
 }
 .outOfFocusArt h3 {
@@ -219,17 +249,76 @@ main img {
   width: 70%;
 }
 
-.btnDisabled {
-  color: var(--light-blue);
-}
-.btnDisabled:hover {
-  color: var(--light-blue);
-  cursor: auto;
-  transform: scale(1);
+#totalCount {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 100%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  margin: 0;
+  color: #2d2a2c89;
+  font-size: 0.9em;
 }
 
-#page_two h2 { color: var(--red); }
-#totalCount {
-  align-self: center;
-  margin: 0;
+/* tables */
+
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+  color: var(--black);
+  font-size: 0.9em;
+}
+
+main th {
+  background-color: #5fa2bc46;
+  color: var(--black);
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 12px;
+}
+
+main td {
+  padding: 12px;
+  border-bottom: 1px solid #e3e3db;
+  text-align: left;
+  vertical-align: top;
+}
+
+main tbody tr:nth-child(even) {
+  background-color: #ebeae8d7;
+}
+
+main tbody tr:nth-child(odd) {
+  background-color: var(--white);
+}
+
+/* Home page spacing */
+#content {
+  padding-top: 40px;
+}
+
+#home #charCount {
+  display: none;
+}
+
+#footerBody .blueText {
+  color: var(--black);
+}
+
+body:not(#home) #homeCarousel {
+  display: none;
+}
+
+#homeCarousel {
+  margin-top: -30px
+}
+
+a,
+a:hover,
+button,
+button:hover {
+  cursor: url("./images/ladybugstill-tiny.png") 8 8, auto !important;
 }

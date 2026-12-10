@@ -32,7 +32,7 @@ fetch(file)
       heading.remove();
     }
 
-    charCount.textContent = countCharacters(withoutReferences(content)) + " characters on this page (references not counted)";
+    charCount.textContent = countCharacters(withoutReferences(content)) + " characters on this page (excluding references)";
   })
   .catch((error) => {
     content.textContent = "Could not load " + file + ": " + error.message;
